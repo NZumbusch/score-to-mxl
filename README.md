@@ -10,3 +10,10 @@ into MusicXML (`.mxl`) that Dorico can import.
 
 ## Status (see docs/STATUS.md for the page-by-page table)
 All 29 pages are transcribed from the scan (pages 22–29 re-read in the latest pass). Remaining uncertain spots, mainly page 21 piano and some dense fugue chords, are marked `#?`.
+
+## Bellinzani – Follia (Sonata op. 3 no. 12)
+* `output/Bellinzani_Follia.mxl` – recorder + basso continuo with figured bass, 18 variations (288 bars).
+* Built directly from the Earlilypond LilyPond sources in `sources/bellinzani_follia/` (no OCR):
+  `python3 tools/ly2mxl.py sources/bellinzani_follia/follia.ly -o output/Bellinzani_Follia.musicxml --mxl output/Bellinzani_Follia.mxl`
+* Source fix: in `diciottesimo_continuo.ly` (var. 18, bars 7 and 15) two figures had quarter instead of eighth
+  durations, which made those bars too long and shifted the figures in the original PDF.
